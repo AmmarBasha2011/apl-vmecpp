@@ -1,20 +1,20 @@
 {
-  "name": "vmecpp",
-  "package": "vmecpp",
-  "version": "1.0.0",
-  "title": "مكتبة vmecpp — مكتبة vmecpp للغة APL للغة APL",
-  "description": "مكتبة vmecpp للغة APL. كلمات عربية للغة APL تلف حزمة vmecpp.",
-  "entry": "vmecpp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vmecpp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vmecpp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vmecpp"
+ "name": "vmecpp",
+ "package": "vmecpp",
+ "version": "1.0.0",
+ "title": "مكتبة vmecpp للغة APL",
+ "description": "مكتبة vmecpp للغة APL. كلمات عربية للغة APL تلف حزمة vmecpp.",
+ "entry": "vmecpp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vmecpp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vmecpp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vmecpp"
 }
