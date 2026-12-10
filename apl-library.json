@@ -3,7 +3,7 @@
  "package": "vmecpp",
  "version": "1.0.0",
  "title": "مكتبة vmecpp للغة APL",
- "description": "مكتبة vmecpp للغة APL. كلمات عربية للغة APL تلف حزمة vmecpp.",
+ "description": "حلّ توازن البلازما المغناطيسي بأسماء عربية: الهندسة والحلّ.",
  "entry": "vmecpp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
